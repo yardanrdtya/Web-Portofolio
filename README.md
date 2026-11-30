@@ -7,7 +7,7 @@ Welcome to my personal portfolio website! This project showcases my skills, proj
 
 ## 📞 Contact Me
 - GitHub: https://github.com/yardanrdtya
-- Linkedln: https://www.linkedin.com/in/yardan-raditya-rafi%E2%80%99-widyadhana-b0130b328/
+- Linkedln: https://www.linkedin.com/in/yardanraditya
 
 ---
 
